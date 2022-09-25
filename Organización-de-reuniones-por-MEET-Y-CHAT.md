@@ -1,4 +1,7 @@
-#24/09 se pacta Reunión por meet 
+
+#24/09 se pacta Reunión por meet.
+fuimos 6 integrantes los que se desarrollo en index.html, para tener las barras del nav y footer para las demás paginas. 
+se divide las tareas de las paginas
 
 
 #23/09
