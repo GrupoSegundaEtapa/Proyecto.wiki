@@ -1,7 +1,10 @@
 
+#26/09 Se pactan la división para realizar el archivo ieee-830. 
+
 #24/09 se pacta Reunión por meet.
 fuimos 6 integrantes los que se desarrollo en index.html, para tener las barras del nav y footer para las demás paginas. 
-se divide las tareas de las paginas
+se divide las tareas de las paginas.
+SE crea una pagina para subir las imágenes de un banco de imágenes. Pag [de pixa](https://pixabay.com/es/users/academia_grupo_estudio-30151984/)
 
 
 #23/09
