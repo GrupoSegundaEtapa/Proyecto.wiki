@@ -1,3 +1,5 @@
+### Archivo imagen de captura documentos a la espera para armar final ieee-830
+[doc 2.1 y 3.1](https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)(https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)
 
 ### 26/09 Se pactan la división para realizar el archivo ieee-830. 
 
