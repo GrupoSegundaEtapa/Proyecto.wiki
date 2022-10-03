@@ -1,23 +1,26 @@
+### 02/10 Encuentro
+* Definir últimos pasos del sprint 0
+*  Definimos nuevas instancias para próximas tareas.
+*  Clonamos Rama de repositorio para seguir editando, el segundo Sprint y trabajar en el colaborativo.
+
+
 ### Archivo imagen de captura documentos a la espera para armar final ieee-830
-[doc 2.1 y 3.1](https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)(https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)
+[doc. 2.1 y 3.1](https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)[ ](https://pixabay.com/es/photos/sprint-0-ieee830-docs-7486275/)
 
 ### 26/09 Se pactan la división para realizar el archivo ieee-830. 
 
-### 24/09 se pacta Reunión por meet.
+### 24/09 se pacta Reunión por meet.(6 integrantes)
 
-fuimos 6 integrantes los que se desarrollo en index.html, para tener las barras del nav y footer para las demás paginas. 
-se divide las tareas de las paginas.
-SE crea una pagina para subir las imágenes de un banco de imágenes. Pag [de pixa](https://pixabay.com/es/users/academia_grupo_estudio-30151984/)
-se compartes ideas de colores y formatos de la pagina. 
+* Se desarrollo en index.html, para tener las barras del nav y footer para las demás paginas. 
+* Se divide las tareas de las paginas.
+* SE crea una pagina para subir las imágenes de un banco de imágenes. Pag [de pixa](https://pixabay.com/es/users/academia_grupo_estudio-30151984/)
+* Se compartes ideas de colores y formatos de la pagina. 
 
 
 ### 23/09
 Se deja asentado que el mail ispc.grupo2@gmail.com, todos los integrantes del grupo tenemos acceso a esa cuenta con contraseña para no tener inconvenientes en el futuro por posibles bajas de los estudiantes.
 
 En el día de la fecha se dividen las ISSUES en la división general de  los  sub-grupos.
-
-
- 
 
 ### 18-09
 * Debate sobre proyectos a presentar y votación
