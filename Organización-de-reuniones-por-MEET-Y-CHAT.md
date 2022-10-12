@@ -1,4 +1,7 @@
-### 11/10 
+### 11/10 Encuentro 
+se instalo cada unos un programa para maquetado visual de la pagina balsamiq.com
+trabajamos en conjunto en línea con https://miro.com/
+se actuializan las ramas todos a la main 
 
 ### 02/10 Encuentro
 * Definir últimos pasos del sprint 0
