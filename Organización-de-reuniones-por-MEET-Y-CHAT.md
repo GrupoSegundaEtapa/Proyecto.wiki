@@ -1,12 +1,12 @@
 ### 11/10 Encuentro 
-*se instalo cada unos un programa para maquetado visual de la pagina https://balsamiq.com
-*trabajamos en conjunto en línea con https://miro.com/
-*se actualizan las ramas todos a la main 
+* se instalo cada unos un programa para maquetado visual de la pagina https://balsamiq.com
+* trabajamos en conjunto en línea con https://miro.com/
+* se actualizan las ramas todos a la main 
 
 ### 02/10 Encuentro
 * Definir últimos pasos del sprint 0
-*  Definimos nuevas instancias para próximas tareas.
-*  Clonamos Rama de repositorio para seguir editando, el segundo Sprint y trabajar en el colaborativo.
+* Definimos nuevas instancias para próximas tareas.
+* Clonamos Rama de repositorio para seguir editando, el segundo Sprint y trabajar en el colaborativo.
 
 
 ### Archivo imagen de captura documentos a la espera para armar final ieee-830
