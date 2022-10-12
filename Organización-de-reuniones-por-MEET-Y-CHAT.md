@@ -1,3 +1,5 @@
+### 11/10 
+
 ### 02/10 Encuentro
 * Definir últimos pasos del sprint 0
 *  Definimos nuevas instancias para próximas tareas.
