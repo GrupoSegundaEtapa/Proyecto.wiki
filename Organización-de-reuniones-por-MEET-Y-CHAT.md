@@ -14,7 +14,7 @@
 
 ### 26/09 Se pactan la división para realizar el archivo ieee-830. 
 
-### 24/09 se pacta Reunión por meet.(6 integrantes)
+### 24/09 se pacta Reunión por meet.
 
 * Se desarrollo en index.html, para tener las barras del nav y footer para las demás paginas. 
 * Se divide las tareas de las paginas.
@@ -40,3 +40,5 @@ En el día de la fecha se dividen las ISSUES en la división general de  los  su
 * División de tareas
 * Creación de grupos de trabajo y ramas de Github
 * Próximo encuentro 20-09 por meet.
+
+
