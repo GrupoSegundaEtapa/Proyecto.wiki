@@ -1,5 +1,5 @@
-##Hola este es el Proyecto wiki!
-de Academia de Ingles ISPC _ grupo 69
+# Organización de reuniones por MEET Y CHAT
+
 
 ### 3/11 Encuentro 
 Reunión para trabajar sobre tema Base de Datos.
