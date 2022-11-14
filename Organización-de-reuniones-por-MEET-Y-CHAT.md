@@ -1,3 +1,7 @@
+
+### 2/11 Encuentro 
+Encuentro grupal para trabajar pagina de Wordpress
+
 ### 11/10 Encuentro 
 * se instalo cada unos un programa para maquetado visual de la pagina https://balsamiq.com
 * trabajamos en conjunto en línea con https://miro.com/
