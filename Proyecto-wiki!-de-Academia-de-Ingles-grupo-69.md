@@ -1,5 +1,10 @@
 # Organización de reuniones por MEET Y CHAT
 
+### Presentación en video en el siguiente enlace
+
+### Se entrega la presentación de la pagina academia en el siguiente enlace [[Academia Ovo](https://gruposegundaetapa.github.io/Proyecto/) ]
+
+### Se realizaron encuentros breves entre compañeros agrupados para la organización del trabajo a realizar. 
 
 ### 3/11 Encuentro 
 Reunión para trabajar sobre tema Base de Datos.
