@@ -1,3 +1,5 @@
+### 3/11 Encuentro 
+Reunión para trabajar sobre tema Base de Datos.
 
 ### 2/11 Encuentro 
 Encuentro grupal para trabajar pagina de Wordpress
