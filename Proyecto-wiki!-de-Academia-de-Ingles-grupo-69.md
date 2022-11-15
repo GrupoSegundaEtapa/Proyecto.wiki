@@ -3,6 +3,7 @@
 ### Presentación en video en el siguiente enlace
 
 ### Se entrega la presentación de la pagina academia en el siguiente enlace [[Academia Ovo](https://gruposegundaetapa.github.io/Proyecto/) ]
+En esta se podran ver los enlces en index, contacto, formulario, quienes somos y acceso al campus, pero por el alojamiento usado de GitHab no levanta los archivos .py por lo que afuera queda el funcionamiento para la base de datos. Por lo que el enlace [Estudiantes que sea navegable es:](https://gruposegundaetapa.github.io/Proyecto/contenido.html)
 
 ### Se realizaron encuentros breves entre compañeros agrupados para la organización del trabajo a realizar. 
 
